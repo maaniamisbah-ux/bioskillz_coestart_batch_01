@@ -1,0 +1,4 @@
+Ali: 72 - C
+Sara: 95 - A
+Omar: 64 - D
+Hina: 88 - B
