@@ -50,7 +50,7 @@ print("------------------------------------------------------------")
 #   C) git status
 #   D) git commit -m "Add task 08"
 
-ex1_order = ""          # e.g. "A, B, C, D"
+ex1_order = "C, B, D, A"          # e.g. "A, B, C, D"
 
 # Predict:
 # 1. What does git status say right after git init in a
@@ -113,28 +113,34 @@ print("------------------------------------------------------------")
 #   git push -u origin main
 # Then paste your repo link here.
 
-repo_link = ""          # e.g. "https://github.com/ali-raza/bioskillz-codestart"
+repo_link = "https://github.com/maaniamisbah-ux/bioskillz_coestart_batch_01"
 
+print("############################################################")
+print("PART B: TASKS")
+print("############################################################")
 
-# ############################################################
-#  PART B: TASKS
-# ############################################################
-
-# ------------------------------------------------------------
-# Task 1: Push everything
-# ------------------------------------------------------------
+print("------------------------------------------------------------")
+print("Task 1: Push everything")
+print("------------------------------------------------------------")
 # Make sure task_01 to task_08 are ALL in your repo, pushed
 # with git (not only uploaded on the website).
 # List the file names you can see on your GitHub repo page.
 
 t1_files_in_repo = [
-    # "ali_raza_task_01.py",
+    "maania_task_01.py",
+    "maania_task_02.py",
+    "maania_task_03.py",
+    "maania_task_04.py",
+    "maania_task_05.py",
+    "maania_task_06.py",
+    "maania_task_07.py",
+    "maania_task_08.py",
 ]
 
 
-# ------------------------------------------------------------
-# Task 2: README.md
-# ------------------------------------------------------------
+print("------------------------------------------------------------")
+print("Task 2: README.md")
+print("------------------------------------------------------------")
 # Create README.md in your repo with:
 #   - a title (# ...)
 #   - one line about CodeStart and who you are
@@ -143,38 +149,50 @@ t1_files_in_repo = [
 # Commit and push it, then check that GitHub shows it under
 # your files. Paste the FIRST line of your README here.
 
-t2_readme_title = ""
+t2_readme_title = "# bioskillz_coestart_batch_01"
 
-
-# ------------------------------------------------------------
-# Task 3: Your history
-# ------------------------------------------------------------
+print("------------------------------------------------------------")
+print("Task 3: Your history")
+print("------------------------------------------------------------")
 # Make at least 3 commits with CLEAR messages (start with a
 # verb: Add, Fix, Update). Then run:
 #     git log --oneline
 # and paste the output between the triple quotes.
 
 t3_git_log = """
-
+15765cb Update README after clone test
+e8f8e3f Update README with intro and task list
+25f28f6 Rename task files with my name
+ae1c5a1 Merge GitHub files with local files
+d680576 Add CodeStart task files
+ecd8c8f Add .gitignore
+1ddfe68 Add files via upload
+e772861 Add files via upload
+af4fb61 Add files via upload
+2463a0c Delete week_01
+e69d0cc Create week_01
+b356177 Initial commit
 """
 
-
-# ------------------------------------------------------------
-# Task 4: .gitignore
-# ------------------------------------------------------------
+print("------------------------------------------------------------")
+print("Task 4: .gitignore")
+print("------------------------------------------------------------")
 # Add a .gitignore file to your repo that skips at least:
 #     __pycache__/
 #     .venv/
 # Commit and push it. Paste its contents here.
 
 t4_gitignore = """
-
+__pycache__/
+.venv/
+.ipynb_checkpoints/
+*.log
+.env
 """
 
-
-# ------------------------------------------------------------
-# Task 5: Clone test
-# ------------------------------------------------------------
+print("------------------------------------------------------------")
+print("Task 5: Clone test")
+print("------------------------------------------------------------")
 # 1. Clone your repo into a NEW folder:
 #        git clone <your repo URL>
 # 2. Edit any file in the cloned copy (e.g. add a line to
@@ -183,14 +201,19 @@ t4_gitignore = """
 # 4. Check the change on GitHub.
 # Write the exact commands you used, one per line.
 
-t5_commands = """
-
+t5_commands = r"""
+cd ~\Desktop
+git clone https://github.com/maaniamisbah-ux/bioskillz_coestart_batch_01.git clone-test
+cd clone-test
+Add-Content README.md "Clone test done"
+git add README.md
+git commit -m "Update README after clone test"
+git push
 """
 
-
-# ------------------------------------------------------------
-# Summary: run this file to check your answers are filled in
-# ------------------------------------------------------------
+print("------------------------------------------------------------")
+print("Summary: run this file to check your answers are filled in")
+print("------------------------------------------------------------")
 answers = {
     "Exercise 1 order": ex1_order,
     "Repo link": repo_link,
