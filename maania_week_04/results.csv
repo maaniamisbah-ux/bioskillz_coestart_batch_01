@@ -1,0 +1,7 @@
+name,group,python,biology,attendance,passed
+Ali,A,72,80.0,90,True
+Sara,B,95,88.0,100,True
+Omar,A,64,,75,True
+Hina,B,88,92.0,95,True
+Zain,A,45,60.0,70,False
+Ayesha,B,81,77.0,85,True
